@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOS Alert</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SOS Emergency Alert 🚨</h1>
+        <form action="/send" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Emergency Contact Email" required>
+            <button type="submit">Send SOS</button>
+        </form>
+    </div>
+</body>
+</html>
